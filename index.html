@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سیستم خودپرداز ATM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="atm-container">
+        <h1>ATM</h1>
+        <h2>سیستم خودپرداز بانک</h2>
+
+        <div id="login-section">
+            <p>لطفاً اطلاعات کارت خود را وارد کنید</p>
+
+            <input type="text" id="card" maxlength="16"
+                   placeholder="شماره کارت ۱۶ رقمی">
+
+            <input type="password" id="pin" maxlength="4"
+                   placeholder="رمز چهار رقمی">
+
+            <button onclick="login()">ورود به سیستم</button>
+
+            <p id="message"></p>
+        </div>
+
+        <div id="welcome-section" class="hidden">
+            <h2>ورود موفقیت‌آمیز بود!</h2>
+            <p>به دستگاه خودپرداز خوش آمدید.</p>
+            <button onclick="logout()">خروج</button>
+        </div>
+
+        <p class="version">ATM - Version 1.0</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
