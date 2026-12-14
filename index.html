@@ -1,39 +1,39 @@
 
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سیستم خودپرداز ATM</title>
+    <title>ATM System V2</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="atm-container">
-        <h1>ATM</h1>
-        <h2>سیستم خودپرداز بانک</h2>
+    <div class="atm">
+        <h1>ATM System</h1>
+        <h2>Welcome</h2>
 
-        <div id="login-section">
-            <p>لطفاً اطلاعات کارت خود را وارد کنید</p>
+        <input type="text" id="card" placeholder="Enter Card Number">
+        <input type="password" id="pin" placeholder="Enter PIN">
 
-            <input type="text" id="card" maxlength="16"
-                   placeholder="شماره کارت ۱۶ رقمی">
+        <button onclick="login()">Login</button>
 
-            <input type="password" id="pin" maxlength="4"
-                   placeholder="رمز چهار رقمی">
+        <p id="message"></p>
 
-            <button onclick="login()">ورود به سیستم</button>
+        <div id="account" style="display:none;">
+            <h2>Account Menu</h2>
 
-            <p id="message"></p>
+            <p id="balance">Your balance: $1000</p>
+
+            <button onclick="withdraw()">Withdraw Money</button>
+
+            <button onclick="logout()">Logout</button>
         </div>
 
-        <div id="welcome-section" class="hidden">
-            <h2>ورود موفقیت‌آمیز بود!</h2>
-            <p>به دستگاه خودپرداز خوش آمدید.</p>
-            <button onclick="logout()">خروج</button>
+        <div id="withdrawBox" style="display:none;">
+            <input type="number" id="amount" placeholder="Enter amount">
+            <button onclick="confirmWithdraw()">Confirm</button>
         </div>
 
-        <p class="version">ATM - Version 1.0</p>
     </div>
 
     <script src="script.js"></script>
